@@ -275,7 +275,7 @@ export const TRANSLATIONS = {
       privacy: 'Privacy Policy',
       terms: 'Terms & Conditions',
       rights: 'Aarogya Dhara Naturopathy Wellness Center. All rights reserved.',
-      templateNote: 'Frontend Website Template • Jashpur',
+      // templateNote: 'Frontend Website Template • Jashpur',
     },
     legal: {
       privacyTitle: 'Privacy Policy',
