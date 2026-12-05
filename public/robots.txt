@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aarogyadhara.example.com/sitemap.xml
+Sitemap: https://www.arogyadharawellness.in/sitemap.xml

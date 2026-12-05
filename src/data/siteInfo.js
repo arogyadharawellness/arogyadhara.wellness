@@ -3,6 +3,7 @@
  * Update values here or replace with a backend configuration response later.
  */
 export const SITE_INFO = {
+  siteUrl: 'https://www.arogyadharawellness.in',
   brandName: {
     en: 'Aarogya Dhara',
     hi: 'आरोग्य धारा',

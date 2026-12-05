@@ -18,7 +18,11 @@ export default function DoctorPage() {
 
   return (
     <>
-      <SeoHead title={t.doctorPage.seoTitle} description={t.doctorPage.seoDesc} />
+      <SeoHead
+        title={t.doctorPage.seoTitle}
+        description={t.doctorPage.seoDesc}
+        image={DOCTOR_DATA.image.src}
+      />
 
       {/* Top Profile Banner */}
       <section className="border-b border-[#E5DEC9]/70 bg-[#F3EFE6]/60 py-12 sm:py-16">

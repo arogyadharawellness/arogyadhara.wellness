@@ -57,6 +57,7 @@ export default function ServiceDetailPage() {
           lang === 'hi' ? 'आरोग्य धारा वेलनेस सेंटर' : 'Aarogya Dhara Wellness Center'
         }`}
         description={service.shortDescription[lang]}
+        image={service.image.src}
       />
 
       {/* Service Banner */}

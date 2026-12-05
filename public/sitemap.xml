@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aarogyadhara.example.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://aarogyadhara.example.com/about</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services</loc><priority>0.9</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/naturopathy</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/acupuncture</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/physiotherapy</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/panchakarma</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/diet-therapy</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/services/yoga-therapy</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/doctor</loc><priority>0.8</priority></url>
-  <url><loc>https://aarogyadhara.example.com/gallery</loc><priority>0.7</priority></url>
-  <url><loc>https://aarogyadhara.example.com/contact</loc><priority>0.9</priority></url>
-  <url><loc>https://aarogyadhara.example.com/privacy-policy</loc><priority>0.3</priority></url>
-  <url><loc>https://aarogyadhara.example.com/terms</loc><priority>0.3</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/about</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services</loc><priority>0.9</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/naturopathy</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/acupuncture</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/physiotherapy</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/panchakarma</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/diet-therapy</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/services/yoga-therapy</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/doctor</loc><priority>0.8</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/gallery</loc><priority>0.7</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/contact</loc><priority>0.9</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/privacy-policy</loc><priority>0.3</priority></url>
+  <url><loc>https://www.arogyadharawellness.in/terms</loc><priority>0.3</priority></url>
 </urlset>

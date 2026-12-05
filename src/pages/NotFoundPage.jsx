@@ -12,6 +12,7 @@ export default function NotFoundPage() {
       <SeoHead
         title={`404 - ${t.notFound.title} | ${SITE_INFO.brandName[lang]}`}
         description={t.notFound.description}
+        noindex
       />
 
       <section className="py-24 sm:py-32">
