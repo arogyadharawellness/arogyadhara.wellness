@@ -562,7 +562,7 @@ export const TRANSLATIONS = {
       privacy: 'गोपनीयता नीति',
       terms: 'नियम एवं शर्तें',
       rights: 'आरोग्य धारा प्राकृतिक चिकित्सा कल्याण केंद्र। सर्वाधिकार सुरक्षित।',
-      templateNote: 'फ्रंटएंड वेबसाइट टेम्पलेट • जशपुर',
+      // templateNote: 'फ्रंटएंड वेबसाइट टेम्पलेट • जशपुर',
     },
     legal: {
       privacyTitle: 'गोपनीयता नीति (Privacy Policy)',
